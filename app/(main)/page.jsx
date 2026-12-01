@@ -35,13 +35,13 @@ export default function Home() {
 
         <div className="relative mx-auto grid min-h-[calc(100dvh-5rem)] max-w-[1280px] items-center gap-12 px-6 py-16 lg:grid-cols-[0.92fr_1.08fr] lg:px-10">
           <div className="max-w-[620px]">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#71845a]/20 bg-white/70 px-4 py-2 text-sm font-bold text-[#5f7f43] shadow-sm">
-              <span className="size-2 rounded-full bg-[#7ea05d]" />
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#71845a]/20 bg-white/70 px-4 py-2 text-sm font-bold text-[#0d542b] shadow-sm">
+              <span className="size-2 rounded-full bg-[#0d542b]" />
               Social management, simplified
             </div>
             <h1 className="text-[48px] font-black leading-[0.98] tracking-[-0.045em] sm:text-[64px] lg:text-[76px]">
               Your social life,
-              <span className="block text-[#5f7f43]">all in one place.</span>
+              <span className="block text-[#0d542b]">all in one place.</span>
             </h1>
             <p className="mt-7 max-w-[540px] text-lg leading-8 text-[#77766f] sm:text-xl">
               Plan, publish, and understand your content without juggling a dozen different tools.
@@ -55,7 +55,7 @@ export default function Home() {
               />
               <Link
                 href="/sign-up"
-                className="group flex shrink-0 items-center justify-center gap-2 rounded-[14px] bg-[#5f7f43] px-6 py-4 font-bold text-white transition hover:bg-[#526e39]"
+                className="group flex shrink-0 items-center justify-center gap-2 rounded-[14px] bg-[#0d542b] px-6 py-4 font-bold text-white transition hover:bg-[#526e39]"
               >
                 Get started
                 <MdArrowForward className="size-5 transition-transform group-hover:translate-x-1" />
@@ -77,7 +77,7 @@ export default function Home() {
               />
             </div>
             <div className="absolute -bottom-5 -left-3 rounded-2xl border border-white/70 bg-white/95 px-5 py-4 shadow-xl sm:left-[-28px]">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#71845a]">This week</p>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d542b]">This week</p>
               <p className="mt-1 text-2xl font-black">+24.8%</p>
               <p className="text-sm text-[#77766f]">audience growth</p>
             </div>
@@ -88,7 +88,7 @@ export default function Home() {
       <section id="features" className="px-6 py-20 sm:py-24 lg:px-10">
         <div className="mx-auto max-w-[1280px]">
           <div className="max-w-xl">
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#71845a]">Built for momentum</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#0d542b]">Built for momentum</p>
             <h2 className="mt-3 text-4xl font-black tracking-tight sm:text-5xl">
               Everything you need to grow.
             </h2>
@@ -111,10 +111,10 @@ export default function Home() {
                   />
                 </div>
                 <div className="px-4 pb-5 pt-6">
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#71845a]">{item.eyebrow}</p>
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d542b]">{item.eyebrow}</p>
                   <h3 className="mt-2 text-2xl font-black tracking-tight">{item.label}</h3>
                   <p className="mt-3 leading-7 text-[#77766f]">{item.description}</p>
-                  <div className="mt-5 flex items-center gap-2 font-bold text-[#5f7f43]">
+                  <div className="mt-5 flex items-center gap-2 font-bold text-[#0d542b]">
                     Explore
                     <MdArrowForward className="transition-transform group-hover:translate-x-1" />
                   </div>
