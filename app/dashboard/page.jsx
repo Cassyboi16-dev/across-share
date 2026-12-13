@@ -6,7 +6,11 @@ import { useEffect, useState } from "react";
 import { BsInstagram, BsTwitterX } from "react-icons/bs";
 import { CgBulb } from "react-icons/cg";
 import { FaBackward, FaLinkedin, FaTiktok, FaYoutube } from "react-icons/fa";
-import { MdAdd, MdClose, MdCloudUpload, MdDeleteOutline, MdEmail, MdLink, MdMenu, MdSearch } from "react-icons/md";
+import { MdAdd, MdClose, MdCloudUpload, MdDeleteOutline, MdEmail, MdMenu, MdSearch } from "react-icons/md";
+import { VscDebugDisconnectCompact } from "react-icons/vsc";
+import { IoSettingsOutline } from "react-icons/io5";
+
+
 
 export default function Dashboard() {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -156,7 +160,7 @@ export default function Dashboard() {
                         className="rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
                     >
                         <Image
-                            src="/Across Share.svg"
+                            src="/Across Share 2.0.svg"
                             width={100}
                             height={100}
                             alt="Across Share Logo"
@@ -176,7 +180,7 @@ export default function Dashboard() {
                             setMobileMenuOpen(false);
                             setActiveView("newPost");
                         }}
-                        className="flex min-h-12 items-center gap-3 rounded-xl bg-[#5f7f43] px-4 text-left text-sm font-bold text-white shadow-sm transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
+                        className="flex min-h-12 items-center gap-3 rounded-xl bg-green-600 px-4 text-left text-sm font-bold text-white shadow-sm transition hover:bg-green-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
                     >
                         <MdAdd className="size-5 shrink-0" />
                         New Post
@@ -187,10 +191,10 @@ export default function Dashboard() {
                             setMobileMenuOpen(false);
                             setActiveView("linkedHandles");
                         }}
-                        className="flex min-h-12 items-center gap-3 rounded-xl px-4 text-left text-sm font-semibold text-[#62665a] transition hover:bg-[#f1f4eb] hover:text-[#405a31] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
+                        className="flex min-h-12 items-center gap-3 rounded-xl px-4 text-left text-sm font-semibold text-[#62665a] transition hover:bg-green-50 hover:text-green-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
                     >
-                        <MdLink className="size-5 shrink-0" />
-                        Link Handles
+                        <VscDebugDisconnectCompact className="size-5 shrink-0" />
+                        Link Socials
                     </button>
                     <button
                         type="button"
@@ -198,7 +202,7 @@ export default function Dashboard() {
                             setMobileMenuOpen(false);
                             setActiveView("planning");
                         }}
-                        className="flex min-h-12 items-center gap-3 rounded-xl bg-lime-200 px-4 text-left text-sm font-semibold hover:shadow-sm hover:shadow-lime-400"
+                        className="flex min-h-12 items-center gap-3 rounded-xl bg-green-200 px-4 text-left text-sm font-semibold hover:border-b-4 hover:border-b-green-400"
                     >
                         <CgBulb className="size-5 shrink-0" />
                         Planning
@@ -206,7 +210,7 @@ export default function Dashboard() {
                 </nav>
 
                 <div className="mt-8 border-t border-[#edf0e8] pt-5 text-xs leading-5 text-[#92958a] md:mt-auto">
-                    Manage your social workspace
+                    Manage your social media workspace
                 </div>
             </aside>
 
@@ -259,7 +263,7 @@ export default function Dashboard() {
                                         <FaYoutube aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">YouTube</span>
-                                    <button type="button" aria-label="Connect YouTube" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect YouTube" className="rounded-xl bg-green-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -269,7 +273,7 @@ export default function Dashboard() {
                                         <BsInstagram aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">Instagram</span>
-                                    <button type="button" aria-label="Connect Instagram" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect Instagram" className="rounded-xl bg-green-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -279,7 +283,7 @@ export default function Dashboard() {
                                         <FaTiktok aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">TikTok</span>
-                                    <button type="button" aria-label="Connect TikTok" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect TikTok" className="rounded-xl bg-green-600  px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -289,7 +293,7 @@ export default function Dashboard() {
                                         <FaLinkedin aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">LinkedIn</span>
-                                    <button type="button" aria-label="Connect LinkedIn" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect LinkedIn" className="rounded-xl bg-green-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -299,7 +303,7 @@ export default function Dashboard() {
                                         <BsTwitterX aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">X</span>
-                                    <button type="button" aria-label="Connect X" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect X" className="rounded-xl bg-green-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -309,7 +313,7 @@ export default function Dashboard() {
                                         <MdEmail aria-hidden="true" />
                                     </span>
                                     <span className="min-w-0 flex-1 truncate text-sm font-bold">Email</span>
-                                    <button type="button" aria-label="Connect X" className="rounded-xl bg-[#5f7f43] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
+                                    <button type="button" aria-label="Connect X" className="rounded-xl bg-green-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-[#526e39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]">
                                         Connect
                                     </button>
                                 </div>
@@ -318,27 +322,44 @@ export default function Dashboard() {
 
                         </div>
 
+                       {/* connected channels */}
 
-
-                        <div className="min-h-dvh bg-[#eaede3a4] rounded-2xl w-full flex items-center justify-center size-7 shadow-sm m-5 shadow-black">
-
-                            <div className="h-80 w-[60%] m-2 gap-8 border bg-[#526e39] rounded-4xl flex flex-col items-center justify-center">
-
-                                <div className="w-full h-10 rounded-sm border border-gray-400">
-
+                        <section aria-labelledby="connected-channels-heading" className="mx-auto mt-8 w-full max-w-3xl">
+                            <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+                                <div>
+                                    <h2 id="connected-channels-heading" className="text-xl font-black tracking-tight sm:text-2xl">
+                                        Connected channels 
+                                    </h2>
+                                    <p className="mt-1 text-sm text-[#777a70]">
+                                        Manage the social accounts linked to your workspace.
+                                    </p>
                                 </div>
-
-                                <div className="w-full h-10 rounded-sm border border-gray-400">
-
-                                </div>
-
-                                <div className="w-full h-10 rounded-sm border border-gray-400">
-
-                                </div>
-
+                                <span className="rounded-full bg-[#edf2e7] px-3 py-1 text-xs font-bold text-[#526e39]">
+                                    1 connected
+                                </span>
                             </div>
 
-                        </div>
+                            <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#e6e8df] bg-white p-4 shadow-sm transition hover:border-[#cbd6bd] hover:shadow-md sm:p-5">
+                                <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-[#fff1f3] text-2xl text-[#ff0033]">
+                                    <FaYoutube aria-hidden="true" />
+                                </span>
+                                <div className="min-w-0 flex-1">
+                                    <p className="truncate text-sm font-bold text-[#292b25]">YouTube</p>
+                                    <p className="mt-1 text-xs text-[#85887d]">Social channel</p>
+                                </div>
+                                <span className="inline-flex items-center gap-2 rounded-full bg-[#edf7ed] px-3 py-1.5 text-xs font-bold text-[#347044]">
+                                    <span aria-hidden="true" className="size-1.5 rounded-full bg-[#438a54]" />
+                                    Connected
+                                </span>
+                                <button
+                                    type="button"
+                                    aria-label="YouTube channel settings"
+                                    className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-[#e6e8df] text-[#62665a] transition hover:bg-[#f7f8f4] hover:text-[#405a31] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#71845a]"
+                                >
+                                    <IoSettingsOutline aria-hidden="true" className="text-xl" />
+                                </button>
+                            </div>
+                        </section>
 
                     </div>
                 ) : activeView === "planning" ? (
@@ -506,7 +527,7 @@ export default function Dashboard() {
                                 Create
                             </p>
                             <h1 className="mt-2 text-3xl font-black tracking-tight sm:text-4xl">
-                                New post
+                                New Post
                             </h1>
                             <p className="mt-2 text-sm leading-6 text-[#777a70]">
                                 Add photos or videos from your device to get started.
