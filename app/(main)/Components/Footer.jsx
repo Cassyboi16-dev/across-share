@@ -19,6 +19,14 @@ const footLinks = [
     {label: "TikTok", url: "https://www.tiktok.com", icon: <AiFillTikTok />}
 ]
 
+const features = [
+    {label: "Email Automation"},
+    {label: "Landing Page Builder"},
+    {label: "Social Media Analytics"},
+    {label: "Post Scheduling"},
+    {label: "Idea Planner"}
+]
+
     return (
         <footer className="bg-green-900 text-white">
             <div className="mx-auto max-w-7xl px-6 py-12 sm:px-10 lg:py-16">
@@ -34,6 +42,13 @@ const footLinks = [
                 <div className="mt-10 grid gap-6 md:grid-cols-2">
                     <section className="min-h-64 rounded-2xl border border-white/15 p-6 sm:p-8">
                         <h2 className="text-center text-2xl font-bold italic sm:text-3xl">Features</h2>
+                        <div className="flex flex-col items-center justify-center gap-3 max-md:flex max-md:items-center max-md:justify-center max-md:gap-2 m-5">
+                            {
+                                features.map((item) => (
+                                    <a href="" key={item} className="text-green-700 hover:text-green-400 hover:underline">{item.label}</a>
+                                ))
+                            }
+                        </div>
                     </section>
 
                     <section className="min-h-64 rounded-2xl border border-white/15 p-6 sm:p-8">
